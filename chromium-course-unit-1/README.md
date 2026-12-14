@@ -2,7 +2,7 @@
 
 **Architecture, Engineering, and the Modern Web Platform**
 
-A one-semester interdepartmental course at NC State, cross-listed between Computer Science, Chemical & Biomolecular Engineering, and Chemistry.
+A one-semester interdepartmental course, cross-listed between Computer Science, Chemical & Biomolecular Engineering, and Chemistry.
 
 > Chromium powers Chrome, Edge, Brave, Opera, Arc, Electron (VS Code, Slack, Discord, Figma desktop), Android WebView, and more. It is one of the largest, most consequential open-source codebases in the world — and almost nothing is taught about it at the university level. This course fixes that.
 
